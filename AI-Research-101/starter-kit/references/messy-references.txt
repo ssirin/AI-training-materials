@@ -1,0 +1,22 @@
+Reference list copied from three old drafts (needs cleaning before it goes into refs.bib)
+-----------------------------------------------------------------------------------------
+
+[1] Seel J, Millstein D, Mills A, Bolinger M, Wiser R. Plentiful electricity turns wholesale prices negative. Advances in Applied Energy 2021;4:100073.
+
+[2] Prokhorov, O. and Dreisbach, D. (2021) "The impact of renewables on the incidents of negative prices in the energy spot markets", Energy Policy, 167.
+
+[3] Zhang, Z. & Davidsen, M. R. (2026). Negative electricity prices and strategic energy storage resources with high renewable penetration. Energy Economics, 164, 109654.
+
+[4] Zhou, Y., Scheller-Wolf, A., Secomandi, N., Smith, S. Electricity trading and negative prices: storage vs. disposal. Management Science.
+
+[5] Seel et al. (2021) - Plentiful electricity turns wholesale prices negative, Adv. Appl. Energy. doi:10.1016/j.adapen.2021.100073
+
+[6] Daví-Arderius, D., Jamasb, T. (2026). Measuring a paradox: zero-negative electricity prices. Energy Policy 98, 102108.
+
+[7] Müller, K., Hansen, L. (2023). Negative prices and battery arbitrage in the Nordic electricity market. The Energy Journal 44(2), 101-125.
+
+[8] Schischke A, Rathgeber A. Explaining the emergence and expansion of negative electricity prices across Europe. Utilities Policy (2026).
+
+[9] Rafizadeh N. The economics of negative price phenomenon in renewable-integrated electricity markets. Energy Econ. 2026;153:109086.
+
+[10] Pavlík M, Vojtek M, Ševc K. The impact of renewable generation variability on volatility and negative electricity prices: implications for the grid integration of EVs. World Electr. Veh. J. 2025, 16(8), 438.
