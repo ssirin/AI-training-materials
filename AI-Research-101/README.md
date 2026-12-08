@@ -28,8 +28,8 @@ To get the kit as one file, download [starter-kit.zip](https://github.com/ssirin
 ## Notes
 
 - The handouts were written for a hands-on workshop with an instructor. You can also work through them on your own.
-- Slide numbers in the prompt cookbook refer to the full 101-slide workshop deck, which is not in this repository.
-- Slides 5, 21, 34 and 35 of the talk show placeholders where screenshots will go.
+- Slide numbers in the prompt cookbook refer to the talk slides.
+- Slides 5, 21, 34 and 35 hold placeholder cards; in the talk the applications are shown live.
 
 ## Licence
 

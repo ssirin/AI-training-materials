@@ -10,7 +10,9 @@ Read **Use when** to find a prompt for your task. Copy the prompt from the shade
 
 The prompts assume Claude Code is open in your project folder. The folder names (`papers/`, `data/`, `results/`, `latex/`) come from the workshop starter kit. Change them to match your project.
 
-Sections B to J follow the research pipeline on slide 41. Use **Search** (B, C) to find sources and **Map** (D to F) to organize, read and check them. Then use **Synthesize** (G to J) to analyze, write, review and submit.
+Sections B to J follow the research pipeline on slide 16. Use **Search** (B, C) to find sources and **Map** (D to F) to organize, read and check them. Then use **Synthesize** (G to J) to analyze, write, review and submit.
+
+Slide numbers refer to the talk slides (`AI-Research-101-talk.pdf`).
 
 ## The six parts of a good research prompt
 
@@ -75,7 +77,7 @@ Check: confirm that each folder named in the draft exists and that you would fol
 
 Check: open the file on disk and confirm it is unchanged. If the edit went through, the rule's path is wrong. A leading single slash is relative to the project folder, not the filesystem root.
 
-**A7. Use what comes with Claude Code.** Use when: you have a long or recurring task or a check you would do by hand (slides 28–30).
+**A7. Use what comes with Claude Code.** Use when: you have a long or recurring task or a check you would do by hand (slide 12).
 
 > /goal latexmk builds latex/main.tex with no undefined references, wording and refs.bib unchanged, or stop after 15 turns
 
@@ -379,7 +381,7 @@ Check: treat the answer as a list of leads and open the cited sources.
 
 > A Gemini Notebook note on \<paper\> says "\<statement\>". Find the sentence in the original PDF that supports it. Quote it and give the page. If you cannot find it, say "not found".
 
-**L5. Connect Gemini Notebook to Claude Code (MCP server, slides 63–64).** Use when: you want to query Gemini Notebook from Claude Code without opening the web app.
+**L5. Connect Gemini Notebook to Claude Code (MCP server).** Use when: you want to query Gemini Notebook from Claude Code without opening the web app.
 
 Google renamed NotebookLM to Gemini Notebook in July 2026. The package and its commands still use the old name. This unofficial third-party package calls Google's internal APIs and saves your Google login cookies. Its page says it may not be aligned with Google's Terms of Service and is for personal, experimental use. Never upload confidential drafts.
 
@@ -416,19 +418,19 @@ uv tool uninstall notebooklm-mcp-cli
 
 # M · Skills worth building
 
-A skill stores instructions you can reuse in `.claude/skills/<name>/SKILL.md`. Call it with `/name` and arguments or with a plain sentence that matches its description. None of these skills comes with Claude Code: you write each one once. Use K1 or the prompts on slides 91, 93, 95 and 97, which build four of the skills. The starter kit's `skill-examples/` folder holds two finished skills adapted to the starter vault, `triage-raindrop` and `ingest-new-docs` (slides 52 and 68); read one before you write your own.
+A skill stores instructions you can reuse in `.claude/skills/<name>/SKILL.md`. Call it with `/name` and arguments or with a plain sentence that matches its description. None of these skills comes with Claude Code: you write each one once. Use K1 or the prompts on slides 45, 46 and 47, which build three of the skills. The starter kit's `skill-examples/` folder holds two finished skills adapted to the starter vault, `triage-raindrop` and `ingest-new-docs` (slide 30 shows the first); read one before you write your own.
 
 Run any prompt in *Start from* by hand about three times before turning it into a skill. The names and arguments are suggestions. Have each skill stop for approval before making changes. The third column tells you what to approve or what to check for a read-only skill.
 
 | Stage | Skill (example call): what it does | You approve / check | Start from |
 |------------|------------------------------------------------|------------------------|----------|
-| Capture | `/triage-raindrop max=30` sorts a read-later inbox. It lists papers to download, creates short notes for articles and flags duplicates (slide 91). | One plan for the whole batch | C1, C2 |
+| Capture | `/triage-raindrop max=30` sorts a read-later inbox. It lists papers to download, creates short notes for articles and flags duplicates (slide 30). | One plan for the whole batch | C1, C2 |
 | Capture | `/file-clippings` files web clips from an inbox folder into topic folders. | The plan table | C3 |
 | Capture | `/file-zotero-notes` moves notes imported from Zotero into each paper's topic folder. | Every move | — |
 | Capture | `/fetch-papers max=10` downloads papers on your download list, starting with open access papers, and checks that each PDF matches the listed paper. | Where each PDF is filed | — |
 | Capture | `/file-downloads` files PDFs you downloaded by hand into the folders your download list names. | The move plan, including unmatched files for you to redirect | — |
 | References | `/library-sync` compares your Zotero or Mendeley library with your project folders, flags duplicates and missing items, and rebuilds refs.bib. | Any write to the library | D4, D5 |
-| Knowledge | `/ingest-new-docs` flags misfiled PDFs, writes one structured review per new paper and checks it against the original, then rebuilds the topic summary (slide 93). | The table of misfiled PDFs before anything moves | L2, L4 |
+| Knowledge | `/ingest-new-docs` flags misfiled PDFs, writes one structured review per new paper and checks it against the original, then rebuilds the topic summary (slide 45). | The table of misfiled PDFs before anything moves | L2, L4 |
 | Knowledge | `/improve-notes <topic> pilot=5` rewrites weak reading notes from the paper and compares each with the original. It starts with a pilot of five. | Old and new notes side by side for the pilot five | L2, L4 |
 | Knowledge | `/source-check latex/refs.bib` checks every citation key and DOI (Crossref, then doi.org). In claims mode, it finds each quote in the PDFs. | Check the read-only report | D2, I1 |
 | Discovery | `/lit-search <question>` searches Scite, Consensus and the web, merges the results and checks every link and DOI before reporting. | Anything it adds to your download list | B1–B3 |
@@ -439,10 +441,10 @@ Run any prompt in *Start from* by hand about three times before turning it into 
 | Code | `/code-check <script>` checks model code against its paper's equations, tests first. | Check the report of mismatches and approve any fixes before they are made | E3, G6 |
 | Math | `/math-check` re-derives each step with SymPy and reports a table. Try "Check the FOCs behind Proposition 2 in my draft". | The scope; it never edits the draft | — |
 | Theory | `/theory-check` looks for counterexamples and missing assumptions. Try "Is this proposition true? Find a counterexample." Judge the result yourself. | The statement before any proof | — |
-| Writing | `/policy-writing` takes a request such as "Two-page policy brief for the regulator's board from this paper" (slide 95). | Which decision the brief serves | E5, H4 |
+| Writing | `/policy-writing` takes a request such as "Two-page policy brief for the regulator's board from this paper" (slide 46). | Which decision the brief serves | E5, H4 |
 | Writing | `/plain-style` shortens and simplifies sentences. Try "Plain style on this section". `/humanizer` removes stock AI phrasing. Try "Remove AI phrasing from this cover letter". | Check that meaning, numbers and citations stay the same | H5 |
 | Ideas | `/new-paper <title>` copies your paper template, drafts its CLAUDE.md and adds the paper to your project list. | The folder name and entries before anything is written | A1 |
-| Review | `/review-paper <paper>` runs editor, methods and field referees in parallel and writes one memo. The field referee uses the sources you provide (slide 97). | Check the read-only memo in revisions/ | I2 |
+| Review | `/review-paper <paper>` runs editor, methods and field referees in parallel and writes one memo. The field referee uses the sources you provide (slide 47). | Check the read-only memo in revisions/ | I2 |
 | Review | `/verify-claims <section>` matches every number to a file in results/ and every citation to a quote in its PDF. It flags missing evidence. | Check the claim list first. The skill only reports findings. | I1 |
 | Review | `/internal-review <paper> <form>` applies your department's or a journal's review form to your draft, question by question. You supply the form. | Check the read-only memo | — |
 | Submission | `/prepare-submission <journal>` checks the draft against the author guidelines and produces a checklist and cover letter. | Every item that needs your input | J1 |

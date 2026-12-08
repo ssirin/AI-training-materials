@@ -1,6 +1,6 @@
 # AI training materials
 
-Training materials on using AI tools in research, by Selahattin Murat Sirin (KAPSARC).
+Training materials on using AI tools in research, by Selahattin Murat Sirin.
 
 | Course | What is in it |
 |---|---|
